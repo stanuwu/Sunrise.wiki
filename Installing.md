@@ -1,3 +1,6 @@
+## Recommended:
+Add an exclusion of the game folder to windows defender. Add an exclusion or disable smart app screening.
+
 ## Installing
 Use the [installer](url).
 
