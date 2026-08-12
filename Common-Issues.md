@@ -5,4 +5,4 @@ This error means "Blocked by Smart App Control". You need to add an exclusion fo
 This means your computer takes too long extracting the required files. Just wait until the sunrise popup is gone and then restart the game.
 
 ### Still having issues?
-Join the [discord](url).
+Join the [discord](https://discord.gg/jQYqhkuh7h).
