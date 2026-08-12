@@ -1,3 +1,8 @@
+## Requirements:
+- Windows 10/11 64bit
+- 100GB Free Storage
+- Steam Account that owns Destiny 2
+
 ## Recommended:
 - Add an exclusion of the game folder to windows defender.
 - Add an exclusion or disable smart app control.
