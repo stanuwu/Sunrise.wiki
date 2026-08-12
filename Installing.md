@@ -18,6 +18,6 @@ Use the [installer](https://github.com/stanuwu/SunriseInstaller/releases/latest)
 
 .\DepotDownloader.exe -app 1085660 -depot 1085662 -manifest 2210332166360342287 -dir <install-location> -username "YOUR_STEAM_ACCOUNT" -remember-password -os windows -osarch 64
 ```
-3. Download the latest dll from [releases](url)
+3. Download the latest dll from [releases](https://github.com/stanuwu/Sunrise/releases/latest)
 4. Replace the file `<game>\bin\x64\steam_api64.dll` with the downloaded file
 5. Start the game through destiny2.exe in the game folder
