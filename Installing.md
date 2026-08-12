@@ -8,7 +8,7 @@
 - Add an exclusion or disable smart app control.
 
 ## Installing
-Use the [installer](url).
+Use the [installer](https://github.com/stanuwu/SunriseInstaller/releases/latest).
 
 ## Manual Install
 1. Download Steam Depot Downloader ([here](https://github.com/SteamRE/DepotDownloader/releases/download/DepotDownloader_3.4.0/DepotDownloader-windows-x64.zip))
