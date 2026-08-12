@@ -20,4 +20,4 @@
 **A:** Maybe. Right now fixing bugs is the higher priority.
 
 ## Still having issues?
-Join the [discord](url)!
+Join the [discord](https://discord.gg/jQYqhkuh7h)!
