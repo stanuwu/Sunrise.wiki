@@ -8,6 +8,7 @@
 - Add an exclusion or disable smart app control.
 
 ## Installing
+!! The folder you select is where the game will be installed !! Chose an empty folder !!
 Use the [installer](https://github.com/stanuwu/SunriseInstaller/releases/latest).
 
 ## Manual Install
