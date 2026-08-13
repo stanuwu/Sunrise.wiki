@@ -19,7 +19,9 @@ Use the [installer](https://github.com/stanuwu/SunriseInstaller/releases/latest)
 2. Download both required depots to the same folder
 
 replace \<steam-username\> with your steam username
+
 replace \<install-location\> with path to where you want to install
+
 wait for the first command to finish before doing the second
 ```
 .\DepotDownloader.exe -app 1085660 -depot 1085661 -manifest 7180122903232116872 -dir <install-location> -username <steam-username> -remember-password -qr -os windows -osarch 64
