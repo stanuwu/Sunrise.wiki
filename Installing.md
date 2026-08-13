@@ -7,8 +7,11 @@
 - Add an exclusion of the game folder to windows defender.
 - Add an exclusion or disable smart app control.
 
+## Important
+- Pick an empty folder, the game will be installed there
+- The steam username is the same you use to sign in, not the on on your profile
+
 ## Installing
-!! The folder you select is where the game will be installed !! Chose an empty folder !!
 Use the [installer](https://github.com/stanuwu/SunriseInstaller/releases/latest).
 
 ## Manual Install
