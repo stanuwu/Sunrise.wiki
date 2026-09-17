@@ -1,1 +1,0 @@
-Please refer to the [sunrise website](https://projectsunrise.dev).
